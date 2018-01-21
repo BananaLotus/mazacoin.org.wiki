@@ -1,6 +1,6 @@
 # MAZA Community Directory
 
-Here is a list of everything MAZA!  Community links, social media, wallets, exchanges, & more!  If you see that something is missing, you are encouraged to add it.
+Here is a list of everything MAZA!  Community links, social media, wallets, exchanges, & more!  If you see that something is missing, let us know.
 
 ## Learn more about MAZA:
 
@@ -20,9 +20,7 @@ https://mazacoin.org
 
 ## Social
 
-### Telegram
-
-[MAZAtribe](https://t.me/mazatribe) - Our main working group on Telegram - Come join us! - This group is connected to MAZA on Discord & IRC.
+[MAZAtribe](https://t.me/mazatribe) - This is our main working group on Telegram - Come join us! - This public group is connected to MAZA on Discord & IRC.
 
 [MAZAhams](https://t.me/mazamemes) - The MAZA Hats & Memes Society. This group is dedicated to Hats, Memes, and MAZA swag. Open Bazaar store in progress. Join us for more info!
 
@@ -41,7 +39,7 @@ https://mazacoin.org
 
 [@MazaCoin](https://twitter.com/MazaCoin) - Official MAZA account 
 
-[@mazatribe](https://twitter.com/mazatribe) - The MAZA Community- that means YOU! :)
+[@mazatribe](https://twitter.com/mazatribe) - The MAZA Community - that means YOU! :)
 
 [@mazaclubMZC](https://twitter.com/mazaclubMZC) - MAZA products & services
 
