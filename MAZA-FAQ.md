@@ -10,6 +10,8 @@
 
 **Why isn't MAZA on more exchanges? / How do we get MAZA listed on more exchanges?**
 
+**When Moon? / When will the price go up? / Any other question that involves the word "moon," "price," "invest," or "news."**
+
 
 
 ## General Information
@@ -20,13 +22,15 @@
 
 **How can I help develop MAZA?**
 
+**How can my business plug in to the MAZA network?**
+
 **How do I mine MAZA?**
 
 **Is there a MAZA whitepaper?**
 
 
 
-## Basic Coin Stats
+## Basic Coin Statistics
 
 **When was the genesis block mined?**
 
@@ -42,9 +46,11 @@ The current block reward is 1,000.00 coins.
 
 **What is the average block time?**
 
-The average block time is ~2 minutes.
+The average block time is 2 minutes.
 
 **What is the final coin supply?**
 
 **When is the next block halving?**
+
+Subsidy halving every 950,000 blocks after block 100,000
 
