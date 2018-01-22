@@ -8,6 +8,8 @@
 
 **Is MAZA being actively being developed?**
 
+Yes. However, we ask that you'd refrain from measuring activity in git commits, especially to the C++ protocol repo [mazad/maza-qt](https://github.com/mazacoin/maza). There are a multitude of applications and packages for many purposes while are under active development, and we find that its best to have a minimum of protocol-altering changes for users to keep up with. There are several github, bitbucket, and private gitlab repositories that developers use to prepare code for release. All code produced by the community is open source, and publicly release once it is complete. Code under development may be developed in public repositories or in private repos, depending on the developers and the nature of the projects. 
+
 **Why isn't MAZA on more exchanges? / How do we get MAZA listed on more exchanges?**
 
 **When Moon? / When will the price go up? / Any other question that involves the word "moon," "price," "invest," or "news."**
