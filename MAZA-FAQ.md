@@ -2,7 +2,7 @@
 
 
 
-## N00B Questions (obviously this needs a better title)
+## Newcomer Questions 
 
 ### **Is there any news about MAZA? / Are there any updates about MAZA?**
 News and updates are made by the community, and this includes you. In general groups active in MAZA don't provide "news" or press releases. Important application updates are announced through various channels, including Telegram, Twitter, Reddit, and others. Updates "about" MAZA (better known as "hype") are highly discouraged by most active contributors. Do not expect them. 
