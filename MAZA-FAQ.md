@@ -49,7 +49,6 @@ Please see the above answer. In general mazans are more interested in the purcha
 
 **How do I mine MAZA?**
 
-**Is there a MAZA whitepaper?**
 
 
 
@@ -67,13 +66,23 @@ MAZA uses SHA-256D Proof-of-Work.
 
 The current block reward is 1,000.00 coins.
 
-**What is the average block time?**
+### **What is the targeted block interval?**
 
 The average block time is 2 minutes.
 
-**What is the final coin supply?**
+### **What is the final coin supply?**
 
-**When is the next block halving?**
+The ultimate coin supply is not actually known. The current protocol specifies that 2.4912billion coins will be produced before the MAZA block reward is reduced to 1 MAZA per block. It is unknown in virtually all of the blockchain industry whether a coin's "total supply cap" will hold once reached. Most current examples are of those coins beginning with a Proof of Work mining period in which the coin supply is produced, and then switched a Proof of Stake system which yields an effective interest rate. It is generally unknown what will happen as a PoW coin reaches its maximum supply. 
+
+Further study has revealed that the deflationary nature of fixed-supply cryptocurrencies may have a significant negative stimulation effect on spending. Bitcoin tends to be hoarded by "hodlers" and not used as the peer to peer e-cash that Satoshi Nakamoto first described. Active maza community members have expressed more interest in making maza into usable cash than they have in having it be something that is a speculative asset for those hodlers. 
+
+### **When is the next block finder's subsidy halving?**
+
+The subsidy halves every 950,000 blocks after block 100,000
+The next halving will be at block height 1,050,000
+
+Current estimations for reaching block 1,050,000 are approximately 20 Apr, 2018. Several factors could affect this, and the subsidy halving could be reached 1-2 weeks before or after that date. If something were to significantly change that outlook, this will be updated. 
+
 
 Subsidy halving every 950,000 blocks after block 100,000
 
